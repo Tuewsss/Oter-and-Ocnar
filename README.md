@@ -58,6 +58,8 @@ Nos temas em cinza, só o brilho muda. Nas versões Color, cada tipo de código 
 
 Abra a pasta no VS Code e pressione `F5` para testar. As outras sete versões são geradas a partir de `themes/oter.json`: edite esse arquivo ou `scripts/paletas.js` e rode `npm run temas`.
 
-## Créditos
+## Licença e créditos
 
-Os ícones são do [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme), com as cores modificadas. Licença MIT, Copyright (c) 2025 Material Extensions. O texto completo está em `icons/LICENSE.txt`.
+O projeto usa a licença [MIT](LICENSE), Copyright (c) 2026 Tuewsss.
+
+Os ícones são do [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme), com as cores modificadas. Eles também usam a licença MIT, Copyright (c) 2025 Material Extensions. O texto completo está em [icons/LICENSE.txt](icons/LICENSE.txt).

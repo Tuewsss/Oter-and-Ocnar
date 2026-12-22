@@ -4,6 +4,7 @@
   "description": "Temas monocromáticos para o VS Code: escuros (Oter) e claros (Ocnar), com versões opcionais em cores opacas.",
   "version": "0.7.0",
   "publisher": "tuewsss",
+  "license": "MIT",
   "icon": "images/logo.png",
   "galleryBanner": {
     "color": "#0a0a0a",
