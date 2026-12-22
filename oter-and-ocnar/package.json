@@ -1,0 +1,100 @@
+{
+  "name": "oter-and-ocnar",
+  "displayName": "Oter and Ocnar for VSCode",
+  "description": "Temas monocromáticos para o VS Code: escuros (Oter) e claros (Ocnar), com versões opcionais em cores opacas.",
+  "version": "0.7.0",
+  "publisher": "tuewsss",
+  "icon": "images/logo.png",
+  "galleryBanner": {
+    "color": "#0a0a0a",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tuewsss/oter-and-ocnar.git"
+  },
+  "homepage": "https://github.com/Tuewsss/oter-and-ocnar#readme",
+  "bugs": {
+    "url": "https://github.com/Tuewsss/oter-and-ocnar/issues"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "monochrome",
+    "minimal",
+    "tema escuro",
+    "tema claro",
+    "icons"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "Oter and Ocnar",
+        "label": "Oter",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oter.json"
+      },
+      {
+        "id": "Oter Soft",
+        "label": "Oter Soft",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oter-soft.json"
+      },
+      {
+        "id": "Oter OLED",
+        "label": "Oter OLED",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oter-oled.json"
+      },
+      {
+        "id": "Oter Color",
+        "label": "Oter Color",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oter-color.json"
+      },
+      {
+        "id": "Ocnar",
+        "label": "Ocnar",
+        "uiTheme": "vs",
+        "path": "./themes/ocnar.json"
+      },
+      {
+        "id": "Ocnar Soft",
+        "label": "Ocnar Soft",
+        "uiTheme": "vs",
+        "path": "./themes/ocnar-soft.json"
+      },
+      {
+        "id": "Ocnar Pure",
+        "label": "Ocnar Pure",
+        "uiTheme": "vs",
+        "path": "./themes/ocnar-pure.json"
+      },
+      {
+        "id": "Ocnar Color",
+        "label": "Ocnar Color",
+        "uiTheme": "vs",
+        "path": "./themes/ocnar-color.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "oter-and-ocnar-material",
+        "label": "Oter and Ocnar",
+        "path": "./icons/icones.json"
+      }
+    ]
+  },
+  "scripts": {
+    "temas": "node scripts/gerar-temas.js",
+    "icones": "node scripts/importar-icones.js",
+    "vscode:prepublish": "npm run temas"
+  }
+}

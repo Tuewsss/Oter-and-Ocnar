@@ -1,0 +1,6 @@
+.vscode/**
+.git/**
+.gitignore
+*.vsix
+images/logo.svg
+scripts/**
